@@ -191,6 +191,24 @@ See `example-app/` for a runnable demo (`bun install` and `bun run start` in tha
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-badge`](https://github.com/Cap-go/capacitor-badge) ([docs](https://capgo.app/docs/plugins/badge/)) — Focused alternative if you only need Setting the app icon badge count (`setBadge` in `rich-notifications` vs `get`, `set`, `increase`, `decrease`, `clear`, `isSupported` in `badge`). Lightweight dedicated badge manager with full `get`/`increase`/`decrease`/`clear` operations and Web Badging API support, without local notification channels or scheduling code.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-incoming-call-kit`](https://github.com/Cap-go/capacitor-incoming-call-kit) ([docs](https://capgo.app/docs/plugins/incoming-call-kit/)) — Native incoming call UI via iOS CallKit and Android full-screen intent notifications. Use for VoIP incoming calls instead of standard local notifications.
+- [`@capgo/capacitor-alarm`](https://github.com/Cap-go/capacitor-alarm) ([docs](https://capgo.app/docs/plugins/alarm/)) — Native OS alarms (AlarmKit / Android AlarmClock & exact alarms) that break through silent/DND modes. Use for clock/wake-up alarms instead of standard scheduled notifications.
+- [`@capgo/capacitor-pretty-toast`](https://github.com/Cap-go/capacitor-pretty-toast) ([docs](https://capgo.app/docs/plugins/pretty-toast/)) — In-app native-first toast banners for transient UI feedback. Use for in-app toasts vs OS notification center entries.
+- [`@capgo/capacitor-firebase`](https://github.com/Cap-go/capacitor-firebase) ([docs](https://capgo.app/docs/plugins/firebase-app/)) — Rich local notifications, channels, progress bars, and scheduling complementing remote push in `@capgo/capacitor-firebase-messaging`. Often paired with Firebase Cloud Messaging to render rich local notifications from data-only push payloads.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`checkPermission()`](#checkpermission)
