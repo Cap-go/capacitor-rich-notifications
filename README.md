@@ -189,8 +189,6 @@ await RichNotifications.display({
 
 See `example-app/` for a runnable demo (`bun install` and `bun run start` in that folder).
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -208,6 +206,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-firebase`](https://github.com/Cap-go/capacitor-firebase) ([docs](https://capgo.app/docs/plugins/firebase-app/)) — Rich local notifications, channels, progress bars, and scheduling complementing remote push in `@capgo/capacitor-firebase-messaging`. Often paired with Firebase Cloud Messaging to render rich local notifications from data-only push payloads.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
